@@ -1,0 +1,21 @@
+body {
+    background-color: lightgray;
+}
+
+h4 {
+    color: blue;
+    text-align: center;
+}
+
+p {
+    color: green;
+    font-size: 20px;
+}
+
+#div1{
+      color :rgb(255, 132, 0);
+      font-size: 18px;
+          width: 740px;
+          height: 100px;
+          background-color: aquamarine;
+      }
